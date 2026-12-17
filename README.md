@@ -1,25 +1,29 @@
 # Tabsheer Hassan Dermatology
 
-A professional single-page clinic website prototype for Dr. Tabsheer Hassan, skin specialist.
+A multi-page professional clinic website prototype for Dr. Tabsheer Hassan, skin specialist.
 
-## Included
+## Pages
 
-- Responsive desktop and mobile layout
-- Dermatology services section
-- Doctor profile and care philosophy
-- Appointment request form with demo validation
-- WhatsApp, call and email placeholders
-- Accessible navigation and reduced-motion support
-- No build step required
+- Home: \`index.html\`
+- About doctor: \`about.html\`
+- Treatments: \`treatments.html\`
+- Services: \`services.html\`
+- Gallery: \`gallery.html\`
+- Blog: \`blog.html\`
+- Contact / appointment: \`contact.html\`
+- FAQs: \`faq.html\`
+- Privacy policy: \`privacy.html\`
+- Terms & conditions: \`terms.html\`
+- Refund policy: \`refund.html\`
 
-## Preview locally
+## Prototype notes
 
-Open \`index.html\` in a browser, or run any static file server from the repository folder.
+The site uses original prototype copy and abstract visual placeholders. Replace the demo phone number, WhatsApp link, address, email, qualifications, registration details, clinic timings, photos and treatment list with verified clinic information before launch. The enquiry form is front-end demo only.
 
-## Before launch
+## Live preview
 
-Replace the demo phone number, WhatsApp link, address, email, qualifications, clinic timings and treatment copy with verified clinic information. Connect the appointment form to a real booking or email service.
+https://mrshameless7761.github.io/tabsherr-hassan-clinic/
 
 ## GitHub Pages
 
-In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select \`main\` and the root folder, then save.
+The repository is configured to deploy from the \`main\` branch root. Updates may take a short time to appear after a commit.

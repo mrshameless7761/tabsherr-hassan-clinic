@@ -1,6 +1,6 @@
-# Tabsheer Hassan Dermatology
+# Sakib Salim Dermatology
 
-A multi-page professional clinic website prototype for Dr. Tabsheer Hassan, skin specialist.
+A multi-page professional clinic website prototype for Dr. Sakib Salim, skin specialist.
 
 ## Pages
 

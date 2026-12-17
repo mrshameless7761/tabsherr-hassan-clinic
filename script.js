@@ -35,16 +35,16 @@ if ("IntersectionObserver" in window) {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
 
-const year = document.querySelector("#year");
-if (year) year.textContent = String(new Date().getFullYear());
+document.querySelectorAll(".js-year").forEach((node) => {
+  node.textContent = String(new Date().getFullYear());
+});
 
-const form = document.querySelector("#contact");
-const status = document.querySelector("#form-status");
-if (form && status) {
+document.querySelectorAll(".demo-form").forEach((form) => {
+  const status = form.querySelector(".form-status");
   form.addEventListener("submit", (event) => {
     event.preventDefault();
-    const name = form.elements.namedItem("name").value.trim();
-    const phone = form.elements.namedItem("phone").value.trim();
+    const name = form.elements.namedItem("name")?.value.trim();
+    const phone = form.elements.namedItem("phone")?.value.trim();
 
     if (!name || !phone) {
       status.textContent = "Please add your name and phone number to continue.";
@@ -52,8 +52,8 @@ if (form && status) {
       return;
     }
 
-    status.textContent = "Thank you — this demo request has been captured. Connect a booking service before launch.";
+    status.textContent = "Thank you — this demo enquiry has been captured. Connect a real clinic workflow before launch.";
     status.style.color = "#4a8b61";
     form.reset();
   });
-}
+});
